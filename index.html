@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momentum</title>
+    <link href="./src/output.css" rel="stylesheet">
+    <!-- daisy ui -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <!-- styles -->
+    <link rel="stylesheet" href="./css/styles.css" />
+
+</head>
+
+<body>
+    <!-- header section -->
+
+    <header>
+        <!-- nav part 1 -->
+        <div class="navbar bg-base-100 shadow-sm bg-black p-3.5">
+            <div class="navbar-start justify-center w-150 ">
+                <div class="dropdown">
+                    <div class="navbar-start lg:hidden">
+                        <div class="dropdown dropdown-end ">
+                            <label tabindex="0" class="btn btn-ghost bg-white">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 6h16M4 12h16M4 18h7" />
+                                </svg>
+                            </label>
+                            <ul tabindex="0"
+                                class="dropdown-content z-[1] menu p-2 shadow bg-base-100 rounded-box w-52">
+                                <li><a class="hover:text-[#E35F21]">Home Service</a></li>
+                                <li><a class="hover:text-[#E35F21]">Service</a></li>
+                                <li><a class="hover:text-[#E35F21]">Location</a></li>
+                                <li><a class="hover:text-[#E35F21]">About the Company</a></li>
+                                <li><a class="hover:text-[#E35F21]">Book Online</a></li>
+                                <li><a class="hover:text-[#E35F21]">Blog & Articles</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-1">
+                    <img class=" w-8 h-8 m-2" src="./img/headerLogo.png" alt="header logo">
+                    <div>
+                        <h1 class="text-xl text-[#EEF8F7]">Momentum</h1>
+                        <p class=" text-[#EEF8F7] text-[10px]"><i>Overhead Garage Door Service</i></p>
+                    </div>
+                </div>
+            </div>
+            <div class=" text-sm navbar-center hidden lg:flex text-[#EEF8F7]">
+                <div class="flex">
+                    <img class="w-10 h-10 mr-2" src="./img/logo1.png" alt="location">
+                    <div class="text-[#EEF8F7] pr-12">
+                        <h1>Our Location</h1>
+                        <p>WV, London, USA</p>
+                    </div>
+                </div>
+
+                <div class="flex">
+                    <img class="w-10 h-10 mr-2" src="./img/logo2.png" alt="contact">
+                    <div class="text-[#EEF8F7] pr-12">
+                        <h1>Contact</h1>
+                        <p>704-292-6111</p>
+                    </div>
+                </div>
+
+                <div class="flex">
+                    <img class="w-10 h-10 mr-2" src="./img/logo3.png" alt="location">
+                    <div class="text-[#EEF8F7] pr-12">
+                        <h1>Our Email</h1>
+                        <p>momentum@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- nav second part -->
+
+        <div class="navbar bg-base-100  shadow-lg px-4 py-2 hidden lg:flex">
+            <div class="navbar-center gap-4 mx-auto  ">
+                <ul class="menu menu-horizontal p-0 gap-4">
+                    <li><a class="hover:text-[#E35F21] text-black" href="#">Home Service</a></li>
+
+                    <li tabindex="0">
+                        <a class="hover:text-[#E35F21] text-black">Service</a>
+                    </li>
+                    <li><a class="hover:text-[#E35F21] text-black" href="#">Location</a></li>
+                    <li><a class="hover:text-[#E35F21] text-black" href="#">About the Company</a></li>
+                    <li><a class="hover:text-[#E35F21] text-black" href="#">Book Online</a></li>
+                    <li><a class="hover:text-[#E35F21] text-black" href="#">Blog & Articles</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- hero section -->
+    <section class="flex flex-col md:flex-col">
+        <!-- hero text -->
+        <div
+            class="relative bg-[url('./img/heroIMG.png')] h-80 bg-cover lg:bg-cover md:bg-cover md:h-screen lg:h-screen w-full bg-no-repeat">
+            <div class="">
+                <div class="text-[#E35F21] text-[20px] pl-10 pt-5 md:pt-20 md:pl-20 lg:pl-30 ">
+                    Built with Integrity
+                </div>
+                <h1
+                    class="hero-title text-white text-[20px] md:text-[30px] lg:text-[60px] absolute pl-10 pt-0  md:pt-10  md:pl-20 lg:pl-30 lg:pt-10 ">
+                    Overhead Garage Door <br> <b> <b>of The Carolinas</b>
+                </h1>
+
+                <div class=" pt-15  pl-10 md:pt-40 md:pl-20 lg:pt-60 lg:pl-30">
+                    <button class="btn text-white mr-2 bg-[#E35F21] w-[8rem] h-[2rem] lg:w-[12rem] lg:h-[4rem]">
+                        Call
+                        Now</button>
+                    <button class="btn btn-outline text-white w-[8rem] h-[2rem] lg:w-[12rem] lg:h-[4rem]"> Our
+                        Service</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- hero card section-->
+        <div
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:mb-10 pl-10 pr-10 md:pl-25 md:pr-25 lg:pt-0 lg:pl-45 lg:pr-45 lg:-mt-35">
+            <!-- card1-->
+            <div class="card bg-base-100 rounded-none shadow-sm  bg-[#FAAB05] ">
+                <figure>
+                    <img class="mt-10" src="./img/repairLogo.png" alt="repair" />
+                </figure>
+                <div class="card-body text-center text-white">
+                    <h2 class="card-title mx-auto">Garage Door Repair</h2>
+                    <p>Need your garage door repaired from a broken spring or bent track? Are you dealing with
+                        worn-out
+                        bottom rubber gaskets
+                        or faulty hinges? We've got you covered.</p>
+                    <div class="card-actions justify-end">
+                    </div>
+                </div>
+            </div>
+
+            <!-- card2 -->
+            <div class="card bg-base-100  shadow-sm  rounded-none bg-[#E35F21] ">
+                <figure>
+                    <img class="mt-10" src="./img/repairLogo.png" alt="repair" />
+                </figure>
+                <div class="card-body text-center text-white">
+                    <h2 class="card-title mx-auto">Replacement Parts</h2>
+                    <p>We only rely on the highest quality garage door repair parts, including springs, tracks,
+                        panels,
+                        and more. All are
+                        installed by our experienced technicians.</p>
+                    <div class="card-actions justify-end">
+                    </div>
+                </div>
+            </div>
+            <!-- card3 -->
+            <div class="card bg-base-100  rounded-none shadow-sm  bg-[#FF7B3E] ">
+                <figure>
+                    <img class="mt-10" src="./img/repairLogo.png" alt="repair" />
+                </figure>
+                <div class="card-body text-center text-white">
+                    <h2 class="card-title mx-auto">24/7 Same Day Service</h2>
+                    <p>Our garage door repair specialists can show you many different options so you know what's
+                        available and what will work
+                        best for your home.</p>
+                    <div class="card-actions justify-end">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+    <!-- installation section -->
+    <section class=" lg:flex justify-center bg-[url('./img/bg1.png')] bg-no-repeat bg-center bg-cover">
+        <div class="lg:w-[50%] pl-15 lg:pl-35 pt-10">
+            <img src="./img/bgIMG1.png" alt="bg-img">
+        </div>
+        <div class="lg:w-[42%] p-20 lg:pl-15 lg:pr-30 ">
+            <h3 class="robot-font p-2 text-[#E35F21]">About us</h3>
+            <div class="poppins-font">
+                <h1 class="p-2 text-[30px]">
+                    Garage door installation, <br> repair or replacement.
+                </h1>
+                <p class="leading-loose p-2 text-[16px]">
+                    Momentum is an industry leading Garage Door Company, supplying individuals and companies with the
+                    products and services
+                    they need. Momentum supplies quality garage door products for your home or business ranging from a
+                    wide variety of
+                    items, no matter what you may be looking for. We work hard to ensure that the products and services
+                    we supply are top
+                    notch quality! Our Technicians have over 30 years of combined experience.
+                    We service NC, SC, GA, and FL! Reach out today, to see if we serve your location!
+                <div> <a href="#" class="text-[#E35F21] -mt-50 -mb-50  ">Load more>></a></div>
+                <!-- <span class="text-[#E35F21] ml-56">Load mor</span> -->
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose us - section -->
+    <section class=" bg-[url('./img/shadow.png')] justify-center  bg-no-repeat lg:flex">
+        <div class="  lg:w-[50%] pt-15 p-20 lg:pl-50">
+            <h3 class="robot-font p-2 text-[#E35F21]">
+                Why Choose Us
+            </h3>
+            <h1 class="poppins-font p-2 text-[30px]">
+                You really won't believe how simple doing business with us really
+            </h1>
+            <p class="poppins-font leading-loose p-2 text-[16px]">
+                Momentum garage door service You really won't believe how simple doing business with us really is. The
+                only thing we'll
+                be needing from you is your address and issues you may be facing with your Overhead Garage Door, and
+                we'll take care of
+                the rest. You can trust us to supply you with the best products in the market as well as our top quality
+                service
+                technicians</p>
+        </div>
+
+        <div class="mx-auto lg:w-[50%] pl-20 lg:pl-35">
+            <img src=" ./img/manIMG.png" alt="man">
+        </div>
+    </section>
+
+    <!-- statistics sectiion -->
+    <section class=" bg-[url('./img/statIMG.png')] bg-no-repeat bg-cover bg-center">
+        <div>
+            <h1 class="  pt-15 lg:pt-30 text-center robot-font text-3xl text-white">Garage door repair services
+                we
+                offer</h1>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2  mx-auto p-20 md:pb-30 md:pr-30 md:pl-30 gap-5">
+
+            <!--   card 1 -->
+            <div
+                class="flex flex-col items-center justify-center pt-10  md:text-clip text-center bg-[#2A2D2E] lg:w-[80%] lg:mx-25 h-full">
+                <div
+                    class="flex flex-col items-center justify-center p-10 lg:-mt-18 text-center bg-[#2A2D2E] w-full h-full">
+
+                    <p class="border-4 border-[#E35F21] w-[133px] h-[115px] text-center pt-10 text-xl text-[#E35F21]">
+                        50%
+                    </p>
+                    <h1 class="poppins-font text-white pt-6 ">Of homeowners <span class=" text-[#E35F21]">use the
+                            garage</span> as their
+                        house’s <br> main entryway.
+                    </h1>
+                </div>
+            </div>
+            <!--  card 2 -->
+            <div
+                class="flex flex-col items-center justify-center pt-10  text-center bg-[#2A2D2E]  lg:w-[80%] w-full h-full">
+                <div class="flex flex-col items-center justify-center p-10 text-center bg-[#2A2D2E] w-full h-full">
+
+                    <p class="border-4 border-[#E35F21] w-[133px] h-[115px] text-center pt-10 text-xl text-[#E35F21]">
+                        80%-90%
+                    </p>
+                    <h1 class="poppins-font text-white pt-6 w-[90%]">When it comes to <span class=" text-[#E35F21]">home
+                            improvement</span> projects, a new garage
+                        door delivers one of the best returns on investment. Typically,
+                        80-90% of your costs for a new garage door are recouped..
+                    </h1>
+                </div>
+            </div>
+
+            <!--  card 3 -->
+            <div
+                class="flex flex-col items-center justify-center p-10  text-center bg-[#2A2D2E] lg:w-[80%] w-full lg:mx-25 h-full">
+                <div class="flex flex-col items-center justify-center p-10 text-center bg-[#2A2D2E] w-full h-full">
+
+                    <p class="border-4 border-[#E35F21] w-[133px] h-[115px] text-center pt-10 text-xl text-[#E35F21]">
+                        80%
+                    </p>
+                    <h1 class="poppins-font text-white pt-6 ">Or more of <span class=" text-[#E35F21]">Americans who own
+                            a
+                        </span> and garage may be taking
+                        preventative maintenance of the heaviest object of the
+                        house for granted.
+                    </h1>
+                </div>
+            </div>
+            <!--  card 4 -->
+            <div
+                class="flex flex-col items-center justify-center p-10 text-center bg-[#2A2D2E]  lg:w-[80%] w-full h-full">
+                <div
+                    class="flex flex-col items-center justify-center lg:-mt-6 md:-mt-18 p-10 text-center bg-[#2A2D2E] w-full h-full">
+
+                    <p class="border-4 border-[#E35F21] w-[133px] h-[115px] text-center pt-10 text-xl text-[#E35F21]">
+                        45%
+                    </p>
+                    <h1 class="poppins-font text-white pt-6 ">Of <span class=" text-[#E35F21]">garage owners
+                        </span>do not get the garage door inspection services since installed it..
+                    </h1>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Responsibility section -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 p-10 md:p-20">
+        <!-- Responsibility img -->
+        <div class="mx-auto md:pt-10 w-[80%] ">
+            <img src="./img/community.png">
+        </div>
+
+        <!-- Responsibility text -->
+        <div class=" lg:w-[70%] md:pt-15 md:pl-15">
+            <h3 class="robot-font p-2 text-[#E35F21]">
+                Our promise
+            </h3>
+            <h1 class="poppins-font p-2 text-[30px]">
+                Responsibility comes
+                first. Our Promise to
+                the Community </h1>
+            <p class="poppins-font leading-loose p-2 text-[16px]">
+                As a local garage door company, we make sure to maintain a social and environmental responsibility to
+                our surrounding
+                areas. The community we work in is our top priority, and so taking care of their well being through the
+                products we
+                supply is extremely important to us.</p>
+        </div>
+    </section>
+    <!-- door repair section -->
+    <section class=" bg-[url('./img/doorRepair.png')] bg-no-repeat bg-cover bg-center">
+        <div class="">
+            <h1 class="  pt-15 lg:pt-30 text-center robot-font text-3xl text-white">Garage door repair services
+                we
+                offer</h1>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  mx-auto p-20 md:pb-30 md:pr-30 md:pl-30 gap-5">
+
+            <!--  repair card 1 -->
+            <div
+                class="flex flex-col items-center justify-center pt-10  md:text-clip text-center bg-[#2A2D2E] w-full h-full">
+                <p class="border border-[#E35F21]  text-center pt-0 text-xl text-[#E35F21]">
+                    <img class="p-2" src="./img/opener.png">
+                </p>
+
+                <h1 class="robot-font pt-5  text-white  ">
+                    Garage door opener <br> <span class=" text-[#E35F21]"> repair </span> </h1>
+                <p class="robot-font pb-5 pl-5 pr-5  text-white ">
+                    In the case your garage door opener malfunctions, our dedicated service crew will be there fast to
+                    get your garage door
+                    operator back in working condition.
+                </p>
+            </div>
+            <!-- repair card 2 -->
+            <div class="flex flex-col items-center justify-center pt-10  text-center bg-[#2A2D2E] w-full h-full">
+                <p class="border border-[#E35F21]  text-center pt-0 text-xl text-[#E35F21]">
+                    <img class="p-2" src="./img/broken.png">
+                </p>
+
+                <h1 class="robot-font pt-5  text-white  ">
+                    Broken spring <br> <span class=" text-[#E35F21]"> Replacement </span> </h1>
+                <p class="robot-font pb-5 pl-5 pr-5  text-white ">
+                    Did you hear a loud snap/bang? Garage door springs have limited lifespans. Our service technicians
+                    repair broken torsion
+                    and extension springs.
+                </p>
+            </div>
+            <!-- repair card 3 -->
+            <div class="flex flex-col items-center justify-center pt-10  text-center bg-[#2A2D2E] w-full h-full">
+                <p class="border border-[#E35F21]  text-center pt-0 text-xl text-[#E35F21]">
+                    <img class="p-2" src="./img/panel.png">
+                </p>
+                <h1 class="robot-font pt-5  text-white  ">
+                    Panel <br> <span class=" text-[#E35F21]"> Replacement </span> </h1>
+                <p class="robot-font pb-5 pl-5 pr-5  text-white ">
+                    If your door has a dented, cracked or broken section, you may not have to replace the whole door.
+                    Depending on your
+                    series door, Individual panel replacement may be an option.
+                </p>
+            </div>
+            <!-- repair card 4 -->
+            <div class="flex flex-col items-center justify-center pt-10  text-center bg-[#2A2D2E] w-full h-full">
+                <p class="border border-[#E35F21]  text-center pt-0 text-xl text-[#E35F21]">
+                    <img class="p-2" src="./img/repair.png">
+                </p>
+
+                <h1 class="robot-font pt-5  text-white  ">
+                    Garage Door <br> <span class=" text-[#E35F21]"> Repair Parts </span> </h1>
+                <p class="robot-font pb-5 pl-5 pr-5  text-white ">
+                    There are many moving parts to a garage door. Explore our diagram to help determine which part of
+                    your garage door is
+                    broken.
+                </p>
+            </div>
+            <!-- repair card 5 -->
+            <div class="flex flex-col items-center justify-center pt-10  text-center bg-[#2A2D2E] w-full h-full">
+                <p class="border border-[#E35F21]  text-center mt-6 text-xl text-[#E35F21]">
+                    <img class="p-2" src="./img/door.png">
+                </p>
+                <div class="pt-6">
+                    <h1 class="robot-font  text-white  ">
+                        Garage Door <br> <span class=" text-[#E35F21]"> Rollers Replacement</span> </h1>
+                    <p class="robot-font pb-5 pl-5 pr-5  text-white ">
+                        Replacing the garage door rollers will ensure smooth operations of your garage door. Our
+                        dedicated
+                        service crew will be
+                        there fast to get your garage door back in working condition.
+                    </p>
+                </div>
+            </div>
+            <!-- repair card 6 -->
+            <div class="flex flex-col items-center justify-center pt-10  text-center bg-[#2A2D2E] w-full h-full">
+                <p class="border border-[#E35F21] text-center pt-0 text-xl text-[#E35F21]">
+                    <img class="p-2" src="./img/group.png">
+                </p>
+
+                <div class="p-0">
+                    <h1 class="robot-font pt-5  text-white  ">
+                        View<br> <span class=" text-[#E35F21]"> All Service </span> </h1>
+                    <p class="robot-font pb-5 pl-5 pr-5  text-white ">
+                        Complete services for your garage door including opener remotes, weather-seal replacement,
+                        broken
+                        keypads and more.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- review  section -->
+    <section class="relative bg-[url('./img/rectangle.png')]   h-screen  w-full bg-no-repeat">
+        <div>
+            <section class="bg-[#1A1A1A] p-10 min-h-screen flex flex-col items-center justify-center">
+                <h2 class="text-white text-3xl font-bold mb-12 text-center">
+                    Our Customers review
+                </h2>
+                <h3 class="text-white poppins-font text-sm">Rated Excellent by Customers.
+                    <div class="rating">
+                        <div class="mask mask-star  bg-[#f35c16]" aria-label="1 star"></div>
+                        <div class="mask mask-star  bg-[#f35c16]" aria-label="2 star"></div>
+                        <div class="mask mask-star  bg-[#f35c16]" aria-label="3 star"></div>
+                        <div class="mask mask-star  bg-[#f35c16]" aria-label="4 star" aria-current="true"></div>
+                        <div class="mask mask-star  bg-[#f35c16]" aria-label="5 star"></div>
+                    </div>
+                    5,000+ reviews.
+                </h3>
+
+
+                <div class="carousel  w-full md:w-3/4 lg:w-full max-w-7xl  ">
+                    <div id="item1" class="
+                     pt-20 flex flex-col justify-center items-center px-4">
+                        <div class="card w-full bg-[#2A2D2E] text-white shadow-xl 
+                            bg-[url('./img/MaskGroup.png')] bg-no-repeat bg-cover bg-center card-body text-center ">
+                            <div class="card-body items-center text-center">
+                                <div class="avatar  mb-4">
+                                    <div class="w-24  -mt-20 ring-4 rounded-full  ring-[#E35F21] ring-offset-base-100 ">
+                                        <img src="./img/girl.png" alt="Shahed Mahmud">
+                                    </div>
+                                </div>
+                                <h3 class="card-title text-xl">Shahed Mahmud</h3>
+                                <p class="text-sm font-light">UX Designer</p>
+                                <div class="rating">
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="1 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="2 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="3 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="4 star" aria-current="true">
+                                    </div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="5 star"></div>
+                                </div>
+                                <p class="mt-4">"Thanks for being there in sudden emergency. I need my dress within 24
+                                    hours, and
+                                    only an hour late."</p>
+                                <div class="text-4xl text-[#E35F21] mt-2">“</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="item2" class=" pt-20 flex flex-col justify-center items-center px-4">
+                        <div
+                            class="card  w-full bg-[#2A2D2E] text-white shadow-xl bg-[url('./img/MaskGroup.png')] bg-no-repeat bg-cover bg-center card-body text-center">
+                            <div class="card-body items-center text-center">
+                                <div class="avatar mb-4">
+                                    <div class="w-24 -mt-20  rounded-full ring-4 ring-[#E35F21] ring-offset-base-100 ">
+                                        <img src="./img/girl.png" alt="Shahed Mahmud">
+                                    </div>
+                                </div>
+                                <h3 class="card-title text-xl">Shahed Mahmud</h3>
+                                <p class="text-sm font-light">UX Designer</p>
+                                <div class="rating">
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="1 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="2 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="3 star" aria-current="true">
+                                    </div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="4 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="5 star"></div>
+                                </div>
+                                <p class="mt-4">"Thanks for being there in sudden emergency. I need my dress within 24
+                                    hours, and
+                                    only an hour late."</p>
+                                <div class="text-4xl text-[#E35F21] mt-2">“</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="item3" class="flex pt-20 flex-col justify-center items-center  px-4">
+                        <div
+                            class="card w-full bg-[#2A2D2E] text-white shadow-xl bg-[url('./img/MaskGroup.png')] bg-no-repeat bg-cover bg-center card-body text-center">
+                            <div class="card-body items-center text-center">
+                                <div class="avatar  mb-4">
+                                    <div class="w-24 -mt-20 rounded-full ring-4 ring-[#E35F21] ring-offset-base-100 ">
+                                        <img src="./img/girl.png" alt="Shahed Mahmud">
+                                    </div>
+                                </div>
+                                <h3 class="card-title text-xl">Shahed Mahmud</h3>
+                                <p class="text-sm font-light">UX Designer</p>
+                                <div class="rating">
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="1 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="2 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="3 star" aria-current="true">
+                                    </div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="4 star"></div>
+                                    <div class="mask mask-star  bg-[#f35c16]" aria-label="5 star"></div>
+                                </div>
+                                <p class="mt-4">"Thanks for being there in sudden emergency. I need my dress within 24
+                                    hours, and
+                                    only an hour late."</p>
+                                <div class="text-4xl text-[#E35F21] mt-2">“</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center w-full py-2 gap-2 mt-8">
+                    <a href="#item1" class="btn btn-circle w-4 h-4  btn-circle bg-white hover:bg-orange-400"></a>
+                    <a href="#item2" class="btn btn-circle w-4 h-4 btn-circle bg-white hover:bg-orange-400"></a>
+                    <a href="#item3" class="btn btn-circle w-4 h-4 btn-circle bg-white hover:bg-orange-400"></a>
+                    <a href="#item3" class="btn btn-circle w-4 h-4 btn-circle bg-white hover:bg-orange-400"></a>
+
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- residential section -->
+    <section class=" mt-50 lg:mt-15  lg:flex justify-center bg-[url('./img/bg1.png')] bg-no-repeat bg-center bg-cover">
+        <!-- residential img -->
+        <div class="lg:w-[50%] pl-15 lg:pl-35 pt-10">
+            <img src="./img/residential1.png" alt="res-img">
+        </div>
+        <!-- residential text -->
+        <div class="lg:w-[42%] p-20 lg:pl-15 lg:pr-30 ">
+            <h3 class="robot-font p-2 text-[#E35F21]">Residential</h3>
+            <div class="poppins-font">
+                <h1 class="p-2 text-[30px]">
+                    Residential garage door <br>repair & installations.
+                </h1>
+                <p class="leading-loose p-2 text-[16px]">
+                    You really won’t believe how simple doing business with us really is. The only thing we’ll be
+                    needing from you is your
+                    address and issues you may be facing with your Overhead Garage Door, and we’ll take care of the
+                    rest. You can trust us
+                    to supply you with the best products in the market as well as our top quality service technicians.
+                    Let us know what we
+                    can do for you today.
+                    <span class="text-[#E35F21] ml-26">Load more>></span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- commercial section -->
+    <section class=" bg-[url('./img/shadow.png')] justify-center  bg-no-repeat lg:flex">
+        <div class="  lg:w-[70%] pt-15 p-20 lg:pl-50">
+            <h3 class="robot-font p-2 text-[#E35F21]">
+                Commercial
+            </h3>
+            <h1 class="poppins-font p-2 text-[30px]">
+                Commercial garage door repairs & installation </h1>
+            <p class="poppins-font leading-loose p-2 text-[16px]">
+                If your company is in need of our services you’ve definitely come to the right place. Overhead Garage
+                Door of the
+                Carolinas has got everything you need to take care of your company’s requirements and will make sure you
+                receive your
+                order as soon as possible. We pride ourselves with the customer service we provide and guarantee you’ll
+                love working
+                with us. <br><span class="text-[#E35F21]">Load more>> </span> </p>
+        </div>
+
+        <div class="pr-15 lg:pr-0 pt-10 lg:w-[60%] pl-20 lg:pl-35 lg:mr-35">
+            <img src=" ./img/commertial1.png" alt="man">
+        </div>
+    </section>
+
+    <!-- footer section -->
+    <footer class="bg-black text-white p-10">
+        <div class="flex flex-wrap items-center justify-center lg:items-start lg:justify-between p-10 mb-8">
+            <aside class="flex flex-col p-0 lg:ml-20 pb-10 rounded-lg m-0">
+                <!--  logo using an image tag  items-left-->
+                <div class="flex gap-2 ">
+                    <img src="./img/headerLogo.png" alt="Momentum logo " class="w-15 h-15 mb-4">
+                    <div>
+                        <h1 class="text-3xl text-[#EEF8F7]">Momentum</h1>
+                        <p class=" text-[#EEF8F7] text-[10px]"><i>Overhead Garage Door Service</i></p>
+                    </div>
+                </div>
+                <p class="text-left pt-4 pb-4">
+
+                    <span class="text-[12px] poppins-font  text-white ">We'll be happy to assist you with any
+                        information <br>
+                        regarding a
+                        specific product or service we provide. <br> Let us know how we
+                        can help!</span>
+                <h2 class="text-xl text-white pt-2 pb-2">Follow Us On</h2>
+                <div class="flex gap-4 ">
+                    <img src="./img/fb.png" alt="Momentum logo for ACME Industries" class="w-15 h-15 mb-4">
+                    <img src="./img/ig.png" alt="Momentum logo for ACME Industries" class="w-15 h-15 mb-4">
+                    <img src="./img/twitter.png" alt="Momentum logo for ACME Industries" class="w-15 h-15 mb-4">
+                </div>
+                </p>
+            </aside>
+
+            <section class="text-white poppins-font ml-6 md:ml-16 text-lg text-center pb-14">
+                <div class=" mr-14 flex flex-col gap-4 text-center">
+                    <a class="link link-hover">Service</a>
+                    <a class="link link-hover">Location</a>
+                    <a class="link link-hover">About the Company</a>
+                    <a class="link link-hover">Book Onlinet</a>
+                    <a class="link link-hover">Blog & Articles</a>
+                </div>
+            </section>
+            <section>
+                <div class=" mr-10 lg:mr-15 md:ml-20 text-base font-light text-[#EEF8F7] ">
+                    <div class="flex mb-6">
+                        <img class="w-14 h-14 mr-2" src="./img/logo1.png" alt="location">
+                        <div class="text-[#EEF8F7] pr-12">
+                            <h1>Our Location</h1>
+                            <p>WV, London, USA</p>
+                        </div>
+                    </div>
+
+                    <div class="flex mb-6">
+                        <img class="w-14 h-14 mr-2" src="./img/logo2.png" alt="contact">
+                        <div class="text-[#EEF8F7] pr-12">
+                            <h1>Contact</h1>
+                            <p>704-292-6111</p>
+                        </div>
+                    </div>
+
+                    <div class="flex mb-6">
+                        <img class="w-14 h-14 mr-2" src="./img/logo3.png" alt="location">
+                        <div class="text-[#EEF8F7] pr-12">
+                            <h1>Out Email</h1>
+                            <p>momentum@gmail.com</p>
+                        </div>
+                    </div>
+                    <button
+                        class="btn text-white ml-20 md:ml-0 lg:mr-2 bg-[#E35F21] w-[8rem] h-[2rem] lg:w-[12rem] lg:h-[4rem]">
+                        Call
+                        Now</button>
+                </div>
+            </section>
+        </div>
+        <div class="mx-auto border-t border-gray-500 w-5/6 -mt-10">
+            <p class=" text-center text-sm text-gray-400 mt-5">
+                © 2021 by Overhead Garage Door of the Carolinas, LLC
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
